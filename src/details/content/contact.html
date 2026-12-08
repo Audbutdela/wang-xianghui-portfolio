@@ -1,0 +1,106 @@
+<section class="section" data-reveal>
+  <p class="section-kicker">森林小游戏</p>
+  <h2>用藤蔓围住小猫</h2>
+  <p class="section-intro">
+    每次在苔藓石块上种下一株藤蔓，小猫都会立即向森林边缘跳一步。整圈外沿都能逃离；只有藤蔓切断它通往任意边缘的全部路线，才算真正围住。
+  </p>
+  <div class="vine-game" id="vineGame" aria-label="用藤蔓围住小猫小游戏">
+    <div class="game-hud">
+      <span class="game-score" id="gameScore" aria-live="polite"
+        >选择一格种下藤蔓</span
+      >
+      <div class="game-tools">
+        <button class="game-skip" id="gameHint" type="button">提示一步</button
+        ><button class="game-skip" id="gameReset" type="button">
+          重新开始
+        </button>
+      </div>
+    </div>
+    <div
+      class="vine-board"
+      id="vineBoard"
+      role="grid"
+      aria-label="藤蔓跳格棋盘"
+    >
+      <svg class="vine-links" id="vineLinks" aria-hidden="true"></svg>
+      <div class="cat-player" id="catPlayer" aria-hidden="true">
+        <img
+          class="cat-player__image"
+          src="portfolio-book/cat-player-360.webp"
+          alt=""
+          decoding="async"
+        /><span class="cat-cheer"
+          ><span class="cat-cheer__bubble">喵！</span
+          ><span class="cat-cheer__heart is-one">♥</span
+          ><span class="cat-cheer__heart is-two">♥</span
+          ><span class="cat-cheer__flower">✿</span></span
+        >
+      </div>
+    </div>
+    <p class="game-instruction">种下一株藤蔓 · 小猫随即跳一格</p>
+    <div
+      class="game-complete"
+      id="gameComplete"
+      aria-hidden="true"
+      role="status"
+    >
+      <div class="game-bloom" id="gameBloom">✿</div>
+      <strong id="gameResultTitle">围住啦</strong>
+      <p id="gameResultCopy">藤蔓封住所有路线，小猫决定留下陪你。</p>
+      <div class="game-actions">
+        <button class="game-contact-button" id="gameAgain" type="button">
+          再来一局</button
+        ><button
+          class="game-contact-button is-secondary"
+          id="gameContactButton"
+          type="button"
+        >
+          查看联系方式
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="contactInfo" data-reveal>
+  <p class="section-kicker">联系方式</p>
+  <h2>欢迎联系我</h2>
+  <div class="contact-hub">
+    <div class="contact-list">
+      <a
+        class="contact-link"
+        href="tel:13718405405"
+        aria-label="拨打王祥辉的电话"
+        ><span>电话</span
+        ><span class="contact-value"
+          >137-1840-5405<small>点击拨打</small></span
+        ></a
+      ><a
+        class="contact-link"
+        href="mailto:Audbutdela@outlook.com?subject=%E4%BD%9C%E5%93%81%E9%9B%86%E4%BA%A4%E6%B5%81"
+        aria-label="给王祥辉发送邮件"
+        ><span>邮箱</span
+        ><span class="contact-value"
+          >Audbutdela@outlook.com<small>点击写邮件</small></span
+        ></a
+      >
+    </div>
+    <aside class="wechat-card">
+      <h3>微信联系</h3>
+      <p>扫码添加时请备注来意。</p>
+      <div class="wechat-qr-slot">
+        <img src="portfolio-book/wechat-qr.png" alt="王祥辉的微信二维码" />
+      </div>
+      <p class="wechat-note">微信号 <strong>Nafilter</strong></p>
+    </aside>
+  </div>
+</section>
+<section class="section" data-reveal>
+  <p class="section-kicker">交流话题</p>
+  <h2>可以聊什么</h2>
+  <div class="copy">
+    <p>
+      互联网与游戏招聘、AI 在招聘流程中的应用、Vibe Coding
+      工具实践，或者徒步、骑行、攀岩和有趣的小电子产品。
+    </p>
+  </div>
+</section>

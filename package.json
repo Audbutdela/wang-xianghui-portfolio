@@ -4,11 +4,12 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "node scripts/generate-details.mjs && vite",
     "verify:source": "node scripts/verify-source.mjs",
     "verify:game": "node scripts/verify-vine-game.mjs",
-    "build": "node scripts/verify-source.mjs && node scripts/verify-vine-game.mjs && vite build",
-    "preview": "vite preview"
+    "build": "node scripts/build.mjs",
+    "preview": "vite preview",
+    "verify:deployment": "node scripts/verify-deployment.mjs"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.8",

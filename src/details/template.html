@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0e1510" />
+    <title>{{title}} — 王祥辉</title>
+    <meta name="description" content="{{deck}}" />
+    <link rel="stylesheet" href="details/detail.{{version}}.css" />
+    <link rel="stylesheet" href="../portfolio-ui.css" />
+    {{preloads}}
+  </head>
+  <body data-page="{{key}}">
+    <header class="topbar">
+      <a class="brand" href="../index.html" aria-label="返回作品集封皮首页"
+        >王祥辉｜作品集</a
+      >
+      <span class="topbar-current" id="topbarCurrent" aria-hidden="true" hidden
+        >{{navLabel}}</span
+      >
+      <nav class="site-links" aria-label="作品集导航">{{navigation}}</nav>
+    </header>
+    <main>
+      <section class="hero">
+        <p class="eyebrow" id="eyebrow">
+          <span class="eyebrow-index">{{index}}</span
+          ><span class="eyebrow-label">{{label}}</span>
+        </p>
+        <h1 id="title">{{title}}</h1>
+        <p class="deck" id="deck">{{deck}}</p>
+      </section>
+      <article class="paper" id="content">{{content}}</article>
+    </main>
+    <script type="module" src="details/navigation.{{version}}.js"></script>
+    {{gameScript}}
+  </body>
+</html>

@@ -8,7 +8,7 @@ import backImage from "./paw-back-720.png";
 import portraitImage from "./portrait-cutout-720.png";
 import "./portfolio-intro.css";
 
-const detailHref = (page) => `./landing-pages/portfolio-detail.html?page=${page}`;
+const detailHref = (page) => `./landing-pages/${page}.html`;
 const lanyardModule = import("./Lanyard");
 const Lanyard = lazy(() => lanyardModule);
 

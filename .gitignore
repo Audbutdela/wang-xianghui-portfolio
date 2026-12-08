@@ -11,3 +11,11 @@ public/landing-pages/portfolio-bookshelf.html
 public/landing-pages/bookshelf-assets/
 public/landing-pages/inner-green-assets/wang-and-cat.jpg
 .vercel
+
+# Detail pages are generated from src/details before dev/build.
+public/landing-pages/about.html
+public/landing-pages/resume.html
+public/landing-pages/ai.html
+public/landing-pages/contact.html
+public/landing-pages/portfolio-detail.html
+public/landing-pages/details/
